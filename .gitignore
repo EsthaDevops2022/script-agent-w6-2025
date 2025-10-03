@@ -1,0 +1,9 @@
+.bash_history
+.bash_logo
+.bash_profile
+.bashrc
+.cshrc
+.ssh/
+.tcshrc
+.viminfo
+.bash_logout
